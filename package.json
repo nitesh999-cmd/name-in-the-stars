@@ -1,0 +1,15 @@
+{
+  "name": "name-in-the-stars",
+  "version": "1.0.0",
+  "description": "A playable greeting: catch 27 fallen stars and they put someone's name back in the sky.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

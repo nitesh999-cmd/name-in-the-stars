@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Name in the stars</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#06061a">
+<meta name="description" content="27 stars fell out of someone's name. Catch them, and the name lights up in the sky.">
+<meta property="og:title" content="27 stars fell out of your name">
+<meta property="og:description" content="Tap, turn your sound on, and catch them.">
+<meta property="og:image" content="https://nitesh999-cmd.github.io/name-in-the-stars/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="sky" aria-hidden="true"></canvas>
+<section class="layer intro-l">
+  <p class="from">From Ravi, for</p>
+  <h1 id="who">Asha</h1>
+  <p class="lead">27 stars fell out of your name tonight. Fly out and catch them.</p>
+  <div class="push"></div>
+  <button id="start" type="button">Start flying</button>
+  <div class="mine"><button id="send" type="button" hidden>Send it</button><button id="own" type="button" hidden>Write your own name</button></div>
+  <p class="note">Best with your sound on</p>
+</section>
+<p id="tip">Slide your thumb to fly</p>
+<section class="layer count-l" aria-hidden="true"><div id="num"></div></section>
+<section class="layer fin-l">
+  <p id="hny">Happy New Year</p>
+  <h2 id="name">Asha</h2>
+  <p id="wish"><span></span><b></b></p>
+  <div class="push"></div>
+  <div id="after"><p>Tap the sky for fireworks.</p><p id="time"></p><div class="btns"><button id="again" type="button">Fly again</button><button id="more" type="button">Write one for someone</button></div></div>
+</section>
+<button id="mute" type="button" aria-pressed="false" aria-label="Turn sound off"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="w" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+<div id="make" role="dialog" aria-modal="true" aria-labelledby="mh"><form autocomplete="off">
+  <h2 id="mh">Write a name in the stars</h2>
+  <div class="one"><label for="f-name">Their name</label><input id="f-name" type="text" maxlength="28"></div>
+  <div class="one"><p class="hint" style="margin-bottom:7px">Or try a made-up name</p><div class="row" id="tries"></div></div>
+  <div class="lots" hidden><label for="f-names">Their names, one on each line</label><textarea id="f-names" rows="5"></textarea></div>
+  <button type="button" class="link" id="swap">Write several names at once</button>
+  <div><label for="f-from">From</label><input id="f-from" type="text" maxlength="28"></div>
+  <fieldset><legend>What for</legend><div class="row" id="occs"></div></fieldset>
+  <div><label for="f-wish">Message</label><input id="f-wish" type="text" maxlength="120"></div>
+  <div><label for="f-greet">Greeting</label><input id="f-greet" type="text" maxlength="28"></div>
+  <div><label for="f-place">Where the sun comes up</label><select id="f-place"></select></div>
+  <div class="two"><button type="submit" id="put">Put it in the sky</button><button type="button" id="back">Back</button></div>
+  <p class="hint">Nothing is uploaded. The card is inside its link, so anyone who has the link can read the names in it.</p>
+  <p class="hint">Map from Natural Earth and <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/nitesh999-cmd/name-in-the-stars">Code and credits</a></p>
+  <div class="lots" hidden><p id="many-note" class="hint" style="margin-bottom:10px"></p><ul id="many"></ul></div>
+</form></div>
+<p id="toast" role="status"></p>
+<div class="plain-l"><p>From Ravi, for</p><h1>Asha</h1><p>Happy New Year. Wishing you a year worth staying up for.</p></div>
+<p id="live" class="sr" aria-live="polite"></p>
+<script src="occasions.js"></script>
+<script src="link.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "name-in-the-stars-film",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node film.mjs people.sample.json" },
+  "dependencies": { "@napi-rs/canvas": "^1.2.1" }
+}
